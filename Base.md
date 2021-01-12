@@ -173,7 +173,7 @@ daps.key.url=https://your-daps-url/.well-known/jwks.json
 
 ### Import a configuration and initialize key- and truststores
 
-Create a json file containing your initial configuration as JsonLD and point to it inside your application properties. An example configuration file can be found [here](./Messaging-Spring#import-a-configuration-and-provide-it-as-a-spring-bean-for-autowiring).
+Create a json file containing your initial configuration as JsonLD and point to it inside your application properties. An example configuration file can be found [here](./Messaging#import-a-configuration-and-provide-it-as-a-spring-bean-for-autowiring).
 
 ```yaml
 ###
