@@ -187,4 +187,4 @@ configuration.trustStorePassword = trustStorePassword
 
 ### Create Messagehandlers
 
-Take a look at the documentation of [messaging-spring](./Messaging-Spring#implement-messagehandlers-for-the-messagetypes-you-want-your-connector-to-support) for this part.
+Take a look at the documentation of [messaging](./Messaging#implement-messagehandlers-for-the-messagetypes-you-want-your-connector-to-support) for this part.
