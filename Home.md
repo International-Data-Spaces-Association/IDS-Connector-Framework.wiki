@@ -6,9 +6,9 @@ It will be developed continuously to improve and simplify the development of IDS
 ## Modules
 
 The IDS Framework consists of multiple modules which are briefly described on this page:
-- [base](./Modules/Base): Contains the standard IDS functionalities. This includes methods for sending IDS messages to another IDS Connector and the IDS Broker, receiving and validating DAPS tokens, processing keys and reading a configuration for the Connector. This module uses Spring Boot which allows to wrap the classes into Spring Boot components for quick development.
-- [configurationmanager](./Modules/Configurationmanager): Utility for connecting to a Configurationmanager, modifying the configuration of your connector via webapp and more (currently an unreleased WIP project).
-- [messaging](./Modules/Messaging): Provides core components for message handling in the IDS Frameworks like message IDSController, MessageDispatcher, MessageHandler and a validation for DAPS token. MessageHandler have to be implemented by the user, own Dispatcher and Resolver can be implemented. The implementation of them has to be application specific.
+- [base](./Base): Contains the standard IDS functionalities. This includes methods for sending IDS messages to another IDS Connector and the IDS Broker, receiving and validating DAPS tokens, processing keys and reading a configuration for the Connector. This module uses Spring Boot which allows to wrap the classes into Spring Boot components for quick development.
+- [configurationmanager](./Configurationmanager): Utility for connecting to a Configurationmanager, modifying the configuration of your connector via webapp and more (currently an unreleased WIP project).
+- [messaging](./Messaging): Provides core components for message handling in the IDS Frameworks like message IDSController, MessageDispatcher, MessageHandler and a validation for DAPS token. MessageHandler have to be implemented by the user, own Dispatcher and Resolver can be implemented. The implementation of them has to be application specific.
 
 For detailed information about the modules and how to use them take a look at their respective pages.
 
