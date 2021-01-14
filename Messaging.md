@@ -17,69 +17,28 @@ via maven:
 
 ## Handling
 
-### IDSController
-Short introduction of this class (description, constructor, necessary methods)
-
-### IDSEndpointService
-Short introduction of this class (description, constructor, necessary methods)
-
 ### MessageDispatcher
-Short introduction of this class (description, constructor, necessary methods)
-
 Receives the incoming Messages, looks at their type and gives them to the `MessageHandler` specified for the specific type. Returns a `RejectionMessage` if no handler exists for the type of the incoming message.
-
-### MessageDispatcherProvider
-Short introduction of this class (description, constructor, necessary methods)
-
-### SpringRequestHandlerResolver
-Short introduction of this class (description, constructor, necessary methods)
 
 ## Model/Filter
 
 ### PreDispatchingFilter
-Short introduction of this class (description, constructor, necessary methods)
-
 Can be implemented for custom filtering of messages before they get handed to the `MessageDispatcher`.
-
-### PreDispatchingFilterResult
-Short introduction of this class (description, constructor, necessary methods)
 
 ## Model/Messages
 
 ### MessageHandler
-Short introduction of this class (description, constructor, necessary methods)
-
 Handles a specific subtype of InfomodelMessage and returns a `MessageResponse` for the handled Message.
 
-### MessagePayload
-Short introduction of this class (description, constructor, necessary methods)
-
-### MessagePayloadImpl
-Short introduction of this class (description, constructor, necessary methods)
-
-## Model/Responses
-
-### Base64EncodedFileBodyResponse
-Short introduction of this class (description, constructor, necessary methods)
-
-### BodyResponse
-Short introduction of this class (description, constructor, necessary methods)
-
-### ErrorResponse
-Short introduction of this class (description, constructor, necessary methods)
-
 ## Components that can be implemented 
-
 - A `RequestHandlerResolver` to find the right MessageHandlers for incoming Messages.
 
 ## Components that have to be implemented
-
 - `MessageHandlers` for handling the different types of Infomodel messages.
 
 ## Examples
 
 ### Import a Configuration and provide it as a Spring Bean for autowiring
-
 Create a class that can import a configuration file and provide the `ConfigurationModel`, `KeyStoreManager` and `Connector` as a bean for autowiring. An example is given below:
 
 ```java
@@ -177,7 +136,6 @@ Create a configuration file containing a JsonLD String of the Configuration. The
 The path to the configuration file can then be set in the `application.properties` file via `configuration.path = configfile.json`.
 
 ### Implement a TokenProvider & DapsPublicKeyProvider
-
 Create an implementation of the `DapsTokenProvider` and `DapsPublicKeyProvider` interfaces. An example is given below.
 
 ```java
@@ -238,7 +196,6 @@ daps.key.url = https://some-daps/.well-known/jwks.json
 ```
 
 ### Implement MessageHandlers for the MessageTypes you want your connector to support
-
 A MessageHandler has to be definied for every MessageType you want your Connector to support. An example for a MessageHandler that is receiving a `RequestMessage` and echoing back its payload is given below.
 
 ```java
