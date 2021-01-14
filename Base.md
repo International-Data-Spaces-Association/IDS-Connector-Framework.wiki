@@ -24,8 +24,6 @@ A connector configuration in the form of a `ConfigurationModel` object is requir
 Utility class which provides static methods for building IDS Broker specific Infomodel messages. This class is used by the `IDSBrokerServiceImpl` class.
 
 ### IDSBrokerServiceImpl
-Short introduction of this class (description, constructor, necessary methods)
-
 Create an `IDSBrokerServiceImpl` instance with your `ConfigurationContainer`, `ClientProvider`, and `DapsTokenProvider`.
 
 ```java
@@ -35,8 +33,6 @@ var idsBrokerServiceImpl= new IDSBrokerServiceImpl(container, provider);
 ## Communication/HTTP
 
 ### IDSHttpServiceImpl
-Short introduction of this class (description, constructor, necessary methods)
-
 Create an `IDSHttpServiceImpl` instance using your clientprovider and send your built message.
 
 ```java
@@ -63,25 +59,17 @@ var message = builder.getRequestBody();
 ## Communication/MQTT
 
 ### IDSMQTTCommunication
-Short introduction of this class (description, constructor, necessary methods)
-
 Implements IDS communication for the MQTT Protocol.
 
 ## Configuration
 
 ### ConfigProducer
-Short introduction of this class (description, constructor, necessary methods)
-
 Parses the configuration and initialize the key- and truststores specified in the `ConfigProperties` via Spring application.properties.
 
 ### ConfigProperties
-Short introduction of this class (description, constructor, necessary methods)
-
 Sets of Properties to configure the imported configuration at startup.
 
 ### ConfigurationContainer
-Short introduction of this class (description, constructor, necessary methods)
-
 The ConfigurationContainer wraps the current configuration with the respective key- and truststore, and manages changes of the configuration.
 
 ### KeyStoreManager (Loading Key- and Truststore)
@@ -97,8 +85,6 @@ Use your configuration as well as passwords for key- and truststore and the alia
 var manager = new KeyStoreManager(config, keyStorePw, trustStorePw, keyAlias);
 ```
 ### ConfigurationContainer
-Short introduction of this class (description, constructor, necessary methods)
-
 Using the `ConfigurationModel` and `KeyStoreManager`, create a `ConfigurationContainer` used for passing configuration and certificates around.
 
 ```java
@@ -111,18 +97,10 @@ container.setClientProvider(provider);
 ```
 
 ### SerializerProvider
-Short introduction of this class (description, constructor, necessary methods)
 
 ## Daps
 
-### DapsValidator
-Short introduction of this class (description, constructor, necessary methods)
-
-### DapsVerifier
-Short introduction of this class (description, constructor, necessary methods)
-
 ### TokenManagerService (Acquiry of a DAPS Token)
-Short introduction of this class (description, constructor, necessary methods)
 Gets DAT Tokens to include them into the ResponseMessages that get sent.
 
 Use your configuration and `KeyStoreManager` to acquire a jwt string from a DAPS.
@@ -136,21 +114,12 @@ var token = new DynamicAttributeTokenBuilder()
 ```
 
 ### TokenProvider
-Short introduction of this class (description, constructor, necessary methods)
 Gets the public key from the DAPS for validating DAT Tokens of incoming messages.
 Gets DAT Tokens to include them into the ResponseMessages that get sent.
 
 ## Util
 
-### ClientProvider
-Short introduction of this class (description, constructor, necessary methods)
-
-### IDSUtils
-Short introduction of this class (description, constructor, necessary methods)
-
 ### MultipartStringParser
-Short introduction of this class (description, constructor, necessary methods)
-
 Use the `MultipartStringParser` utility to parse a Multipart Message from a String.
 
 ```java
