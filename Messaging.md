@@ -1,5 +1,5 @@
-The `messaging` module contains the core components of the IDS Framework messagehandling. The `MessageDispatcher` can dispatch incoming Infomodel `RequestMessage`s to the different specified `MessageHandler`s. Interfaces exist for the MessageHandler and MessageDispatcher to implement user specific functionality. 
-This makes it much more easier to create an IDS connector with this IDS Framework. The only thing that is left to do for the developer before starting an IDS connector, which was created with this IDS Framework as dependency, is to create at least one MessageHandler class for a specific message type.
+The `messaging` module contains the core components of the IDS Framework messagehandling. The `MessageDispatcher` can dispatch incoming Infomodel `RequestMessage`s to the different specified `MessageHandler`s. An Interface exist for the MessageHandler to implement user specific functionality. 
+The only thing that is left to do for the developer before starting an IDS connector, which was created with this IDS Framework as dependency, is to create at least one MessageHandler class for a specific message type. This makes it much more easier to create an IDS connector with this IDS Framework. 
 
 # Usage
 
